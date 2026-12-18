@@ -1,17 +1,16 @@
 ![logo](https://github.com/hashleycuachin03-code/hashleycuachin03-code/blob/main/Cofounder%20lets%20you%20run%20an%20entire%20company%20with%20AI.gif)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A2E2B,50:CD853F,100:FAF0E6&height=220&section=header&text=Hello,%20I'm%20Hashley!&fontSize=48&animation=twinkling&fontColor=ffffff&desc=Software%20Engineer%20%7C%20Data%20Scientist&descSize=20&descAlignY=68" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D4A2E,50:50CD85,100:FAF0E6&height=220&section=header&text=Hello,%20I'm%20Hashley!&fontSize=48&animation=twinkling&fontColor=ffffff&desc=Software%20and%20AI%20Engineer%20%7C%20Data%20Scientist&descSize=20&descAlignY=68" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/hashleycuachin03-code">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=CD853F&center=true&vcenter=true&width=600&lines=A+passionate+Full-Stack+Developer;Building+with+React%2C+Node.js%2C+%26+Express;Learning+Data+Science" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=50CD85&center=true&vcenter=true&width=680&lines=A+passionate+Full-Stack+Developer;Building+with+React%2C+Node.js%2C+%26+Express;Data+Scientist+%26+Learning+AI+Engineering" alt="Typing SVG" />
   </a>
 </p>
 
 ---
-
 ### About Me
 
 I am a Software Engineer and Full-Stack Web Development learner building applications across desktop GUI architectures, dynamic web interfaces, RESTful APIs, and relational databases.
@@ -20,6 +19,12 @@ I am a Software Engineer and Full-Stack Web Development learner building applica
 - Building projects using **React**, **Node.js**, **Express**, and **JavaScript**
 - Profile: [hashleycuachin03-code](https://github.com/hashleycuachin03-code/hashleycuachin03-code)
 
+#### Currently Learning: AI Engineering
+
+- **LLM Applications & RAG:** Designing grounded retrieval pipelines, embeddings, and context-aware workflows.
+- **Prompting, Evaluation & Agents:** Building structured outputs, tool-using agents, and repeatable quality checks.
+- **MLOps & Reliability:** Focusing on latency, observability, and dependable production deployments.
+  
 ---
 
 ### Tech Stack
